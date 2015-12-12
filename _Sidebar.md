@@ -1,2 +1,4 @@
-- 피드백
+- 1차 마일스톤
+    - [서비스 기획 초안](https://github.com/baecheese/eungjing/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D_2015.12)
+    - [핵심 시나리오 기획 초안](https://github.com/baecheese/eungjing/wiki/%ED%95%B5%EC%8B%AC-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EA%B8%B0%ED%9A%8D-%EC%B4%88%EC%95%88)
     - [마일스톤 1차 데모 후 피드백](https://github.com/baecheese/eungjing/wiki/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-1%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%ED%9B%84-%ED%94%BC%EB%93%9C%EB%B0%B1)
