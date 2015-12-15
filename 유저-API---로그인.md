@@ -3,13 +3,18 @@
 |  uri  | http method | requset format | requires authentication | Rate limited |          
 | :---- | ----------- | -------------- | ------------------------| -----------: |
 | /user  |  POST   | JOSN    ||||
-                     {
-                        "name" : "jing"
-                      , "password" : "1234qwer"
-                      , "hint_Q" : "1"
-                      , "hint_A" : "1"
-                      , "job" : "1"
-                      , "smoking" : "1"
-                       }
 
-### 3. 출력 결과 필드 (response field)
+
+### 2. requset format 관련 세부 사항
+
+* /user
+
+{
+    "name" : "jing"
+    , "password" : "1234qwer"
+    , "hint_Q" : "1"
+    , "hint_A" : "1"
+    , "job" : "1"
+    , "smoking" : "1"
+}
+
