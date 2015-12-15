@@ -9,12 +9,12 @@
 
 * /user
 
-{
-    "name" : "jing"
-    , "password" : "1234qwer"
-    , "hint_Q" : "1"
-    , "hint_A" : "1"
-    , "job" : "1"
-    , "smoking" : "1"
-}
+> {
+>    "name" : "jing"
+>    , "password" : "1234qwer"
+>    , "hint_Q" : "1"
+>    , "hint_A" : "1"
+>    , "job" : "1"
+>    , "smoking" : "1"
+> }
 
