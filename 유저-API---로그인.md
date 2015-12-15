@@ -2,7 +2,7 @@
 
                                      ** (세부사항 2 참고)
 | * |  uri  | http method | request format** | response format | requires authentication |          
-|:---| ---- | ----------- | -------------- | ---------------| -----------: |
+|:---| ---- | ----------- | -------------- | ---------------| ----------- |
 | 1 | /user  |  POST   | JOSN  | string - **success** / **fail** | NO | 
 | 2 | /user/join  | GET | - | user_form.html | NO   |
 | 3 | /user/login | POST | 
