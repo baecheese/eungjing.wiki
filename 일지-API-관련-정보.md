@@ -1,11 +1,37 @@
 ### 1. 일지 API 관련 정보
 
-| * |  uri  | http method | request format** | response format | requires authentication |          
+| * |  uri  | http method | request format | response format | requires authentication |          
 |:---| ---- | ----------- | -------------- | ---------------| ----------- |
-| 1 | /user  |  POST   | JOSN  | string - **success** / **fail** | NO | 
-| 2 | /user/join  | GET | - | user_form.html | NO   |
-| 3 | /user/<string:user_name> | GET | userDao.py ↓ find_user | jsonify(user.__dict__) | YES | 
-| 4 | /user/login | POST | - | True - **form_eungalog** / **False** | NO ||
+| 1 | /eungalog  |  POST   | JOSN  | jsonify(eungalog.__dict__) | YES | 
+| 2 | /user/<string:user_name>/eungalog  | GET | - | jsonify(eungalog.__dict__) | NO   |
+| 3 | /eungalog | GET | application/json | eungalog.html | YES ||
 
 
-** 표 수정중
+### 2. requset format 관련 세부 사항
+
+* 1
+ - /eungalog [JOSN]
+
+          {
+
+              "weather" : "4"
+              , "size" : "1"
+              , "feature" : "5"
+              , "satisfaction" : "4"
+              , "user_name" : "cheese"
+
+          }
+
+
+### 3. response format 관련 세부 사항
+
+* 1, 2
+  - /eungalog
+  - /user/<string:user_name>/eungalog
+  - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/model/eungalog.py)
+ 
+
+* 3
+  - /eungalog
+  - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/templates/eungalog.html)
+
