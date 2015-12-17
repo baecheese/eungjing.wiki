@@ -2,36 +2,38 @@
 
 | * |  uri  | http method | request format | response format | requires authentication |          
 |:---| ---- | ----------- | -------------- | ---------------| ----------- |
-| 1 | /eungalog  |  POST   | JOSN  | jsonify(eungalog.__dict__) | YES | 
-| 2 | /user/<string:user_name>/eungalog  | GET | - | jsonify(eungalog.__dict__) | NO   |
-| 3 | /eungalog | GET | application/json | eungalog.html | YES ||
-
+| 1 | /user  |  POST   | JOSN  | string - **success** / **fail** | NO |
+| 2 | /user/form | GET | - | user_form.html | NO |
+| 3 | /user/login | POST | - | True(**form_eungalog**) / **False** | NO |
+| 4 | /user/<string:user_name> | GET | - | jsonify(user.__dict__) | YES ||
 
 ### 2. requset format 관련 세부 사항
 
 * 1
- - /eungalog [JOSN]
+ - /user [JOSN]
 
           {
-
-              "weather" : "4"
-              , "size" : "1"
-              , "feature" : "5"
-              , "satisfaction" : "4"
-              , "user_name" : "cheese"
-
+              "name" : "jing",
+              "password" : "1234",
+              "hint_Q" : "3",
+             "hint_A" : "cat",
+              "job" : "woman",
+              "smoking" : "kk"
           }
 
 
 ### 3. response format 관련 세부 사항
 
-* 1, 2
-  - /eungalog
-  - /user/<string:user_name>/eungalog
-  - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/model/eungalog.py)
+* 2
+  - /user/join
+  - [user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
  
 
 * 3
-  - /eungalog
-  - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/templates/eungalog.html)
+  - /user/login
+  - True -> [eungalog.html](https://github.com/baecheese/eungjing/blob/master/templates/eungalog.html)
 
+* 4
+  - /user/<string:user_name>
+      → user_dao.find_user
+  - [userDao.py](https://github.com/baecheese/eungjing/blob/master/repository/userDao.py)
