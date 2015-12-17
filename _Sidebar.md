@@ -9,5 +9,5 @@
 --------------------------------
 - API 문서
     - [유저 관련](https://github.com/baecheese/eungjing/wiki/%EC%9C%A0%EC%A0%80-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
-    - [일지 관련]()
-    - [예측 관련]()
+    - [일지 관련](https://github.com/baecheese/eungjing/wiki/%EC%9D%BC%EC%A7%80-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
+    - [예측 관련](https://github.com/baecheese/eungjing/wiki/%EC%98%88%EC%B8%A1-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
