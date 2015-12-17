@@ -10,7 +10,8 @@
 
 ### 2. requset format 관련 세부 사항
 
-* 1 [ /user, JOSN ]
+* 1
+ - /user [JOSN]
 
 
            {
@@ -23,8 +24,16 @@
            }
 
 
-* 2 [ /user/join ]
-
+* 2
+  -  /user/join
   - [user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
 
-* 3 
+
+* 3
+  - /user/<string:user_name>
+  - [userDao.py](https://github.com/baecheese/eungjing/blob/master/repository/userDao.py)
+
+
+* 4
+  - /user/login
+  - [eungalog.html](https://github.com/baecheese/eungjing/blob/master/templates/eungalog.html)
