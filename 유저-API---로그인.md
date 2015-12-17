@@ -5,7 +5,7 @@
 | 1 | /user  |  POST   | JOSN  | string - **success** / **fail** | NO | 
 | 2 | /user/join  | GET | - | user_form.html | NO   |
 | 3 | /user/<string:user_name> | GET | userDao.py → find_user | jsonify(user.__dict__) ->? | YES | 
-| 4 | /user/login | POST | - | 1. True → form_eungalog 2. False | NO ||
+| 4 | /user/login | POST | - | **True** → form_eungalog / **False** | NO ||
 
 
 ### 2. requset format 관련 세부 사항
@@ -25,6 +25,6 @@
 
 * 2 (/user/join, user_form.html)
 
-
+[user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
 
 * 3 
