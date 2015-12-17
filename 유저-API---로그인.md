@@ -10,7 +10,7 @@
 
 ### 2. requset format 관련 세부 사항
 
-* 1 - /user, JOSN
+* 1 [ /user, JOSN ]
 
 
            {
@@ -23,7 +23,7 @@
            }
 
 
-* 2 (/user/join, user_form.html)
+* 2 [ /user/join ]
 
   - [user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
 
