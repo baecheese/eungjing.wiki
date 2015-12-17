@@ -26,8 +26,8 @@
 ### 3. response format 관련 세부 사항
 
 * 1, 2
-  -  /eungalog
-  -  /user/<string:user_name>/eungalog
+  - /eungalog
+  - /user/<string:user_name>/eungalog
 
   - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/model/eungalog.py)
 
