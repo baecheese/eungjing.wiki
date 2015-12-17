@@ -25,6 +25,6 @@
 
 * 2 (/user/join, user_form.html)
 
-               [user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
+  - [user_form.html](https://github.com/baecheese/eungjing/blob/master/templates/user_form.html)
 
 * 3 
