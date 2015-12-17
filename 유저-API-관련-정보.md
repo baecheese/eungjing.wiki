@@ -1,6 +1,6 @@
 ### 1. 유저 API 관련 정보
 
-| * |  uri  | http method | request format** | response format | requires authentication |          
+| * |  uri  | http method | request format | response format | requires authentication |          
 |:---| ---- | ----------- | -------------- | ---------------| ----------- |
 | 1 | /eungalog  |  POST   | JOSN  | jsonify(eungalog.__dict__) | YES | 
 | 2 | /user/<string:user_name>/eungalog  | GET | - | jsonify(eungalog.__dict__) | NO   |
@@ -22,8 +22,13 @@
 
           }
 
-* 2
+
+### 3. response format 관련 세부 사항
+
+* 1, 2
+  -  /eungalog
   -  /user/<string:user_name>/eungalog
+
   - [eungalog.py](https://github.com/baecheese/eungjing/blob/master/model/eungalog.py)
 
 
