@@ -6,6 +6,9 @@
 - 2차 마일스톤
     - [응가일지 패턴조합 목록](https://github.com/baecheese/eungjing/wiki/%EC%9D%91%EA%B0%80%EC%9D%BC%EC%A7%80-_-%ED%8C%A8%ED%84%B4-%EC%A1%B0%ED%95%A9-%EA%B8%B0%ED%9A%8D)
 
+ - 3차 마일스통
+    - [프로젝트 1차 최종 기획 및 목록 수정안](https://github.com/baecheese/eungjing/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B7%B0-%EC%88%98%EC%A0%95-%EA%B8%B0%ED%9A%8D%EC%95%88)
+
 --------------------------------
 - API 문서
     - [유저 관련](https://github.com/baecheese/eungjing/wiki/%EC%9C%A0%EC%A0%80-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
