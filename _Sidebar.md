@@ -1,3 +1,8 @@
+- <응가하라 2030> 서비스 기획안
+    - [기획안](https://github.com/baecheese/eungjing/wiki/%EC%9D%91%EA%B0%80%ED%95%98%EB%9D%BC-2030-%EC%9B%B9%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+
+----------------------------------------------------------------------------------
+
 - 1차 마일스톤
     - [서비스 기획 초안](https://github.com/baecheese/eungjing/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D_2015.12)
     - [핵심 시나리오 기획 초안](https://github.com/baecheese/eungjing/wiki/%ED%95%B5%EC%8B%AC-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EA%B8%B0%ED%9A%8D-%EC%B4%88%EC%95%88)
