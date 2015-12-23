@@ -17,3 +17,10 @@
 - API 문서
     - [유저 관련](https://github.com/baecheese/eungjing/wiki/%EC%9C%A0%EC%A0%80-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
     - [일지 관련](https://github.com/baecheese/eungjing/wiki/%EC%9D%BC%EC%A7%80-API-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%B3%B4)
+
+----------------------------------
+◈ 배포 및 런칭 완료 (버전 1.0)
+-----------------------------------
+◈ 버전 업데이트
+* 버전 1.1
+   - [최초 런칭 후 피드백 및 업데이트 기획](https://github.com/baecheese/eungjing/wiki/%EC%9D%91%EA%B0%80%ED%95%98%EB%9D%BC-2030-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B0%ED%8F%AC-%ED%9B%84,-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%84%ED%9A%8D)
