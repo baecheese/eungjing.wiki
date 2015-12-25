@@ -32,3 +32,4 @@
 
 * **파이썬 웹프로그래밍** 플라스크를 이용한 쉽고 빠른 웹 개발
    - [파이썬과 웹 애플리케이션](https://github.com/baecheese/eungjing/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC%EA%B3%BC-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98)
+   - [플라스크 시작하기⑴](https://github.com/baecheese/eungjing/wiki/%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%81%AC-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-(1))
