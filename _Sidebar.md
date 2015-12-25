@@ -28,7 +28,7 @@
 
 
 -----------------------------------
-### ◈ 학습일지
+### ◈ 학습노트
 
 * **파이썬 웹프로그래밍** 플라스크를 이용한 쉽고 빠른 웹 개발
    - [파이썬과 웹 애플리케이션](https://github.com/baecheese/eungjing/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC%EA%B3%BC-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98)
