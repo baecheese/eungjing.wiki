@@ -25,3 +25,10 @@
 
 * 버전 1.1
    - [최초 런칭 후 피드백 및 업데이트 기획](https://github.com/baecheese/eungjing/wiki/%EC%9D%91%EA%B0%80%ED%95%98%EB%9D%BC-2030-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B0%ED%8F%AC-%ED%9B%84,-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B0%8F-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+
+
+-----------------------------------
+### ◈ 학습일지
+
+* **파이썬 웹프로그래밍** 플라스크를 이용한 쉽고 빠른 웹 개발
+   - [파이썬과 웹 애플리케이션](https://github.com/baecheese/eungjing/wiki/%ED%8C%8C%EC%9D%B4%EC%8D%AC%EA%B3%BC-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98)
